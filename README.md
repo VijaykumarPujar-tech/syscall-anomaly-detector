@@ -175,7 +175,7 @@ syscall-anomaly-detector/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/syscall-anomaly-detector.git
+git clone https://github.com/VijaykumarPujar-tech/syscall-anomaly-detector.git
 cd syscall-anomaly-detector
 ```
 
@@ -360,7 +360,7 @@ screenshots/
 
 # 👨‍💻 Authors
 
-Linux Kernel Programming Mini Project
+Linux Kernel Programming Project
 
 Developed for academic and educational purposes.
 
